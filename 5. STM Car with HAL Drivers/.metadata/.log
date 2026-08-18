@@ -1,0 +1,48 @@
+!SESSION 2026-08-17 17:18:59.289 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\Users\Raymond\OneDrive\Documents\Git Repos\STM32-BoardCar\5. STM Car with HAL Drivers
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-08-17 17:19:06.164
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-08-17 17:19:06.166
+!MESSAGE Log4j2 initialized with config file C:\Users\Raymond\OneDrive\Documents\Git Repos\STM32-BoardCar\5. STM Car with HAL Drivers\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-08-17 17:19:09.624
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-08-18 05:55:33.158 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-08-18 05:55:51.208
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-08-18 05:55:51.209
+!MESSAGE Log4j2 initialized with config file C:\Users\Raymond\OneDrive\Documents\Git Repos\STM32-BoardCar\5. STM Car with HAL Drivers\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-08-18 05:55:55.693
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-18 06:07:05.392
+!MESSAGE Indexed 'RC_Car' (17 sources, 78 headers) in 3.32 sec: 3,766 declarations; 14,416 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.011%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-18 06:30:26.771
+!MESSAGE Indexed 'RC_Car' (18 sources, 79 headers) in 1.25 sec: 3,775 declarations; 14,634 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.011%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-18 06:30:30.326
+!MESSAGE Indexed 'RC_Car' (18 sources, 79 headers) in 0.989 sec: 3,775 declarations; 14,634 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.011%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-18 06:37:13.065
+!MESSAGE Indexed 'RGB' (22 sources, 109 headers) in 2.36 sec: 7,732 declarations; 27,977 references; 2 unresolved inclusions; 36 syntax errors; 188 unresolved names (0.52%)
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.launch 2 0 2026-08-18 06:48:06.959
+!MESSAGE Won't launch debug session since we failed to locate the binary.
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.launch 2 0 2026-08-18 06:53:52.955
+!MESSAGE Won't launch debug session since we failed to locate the binary.
